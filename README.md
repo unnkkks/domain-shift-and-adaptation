@@ -179,7 +179,6 @@ reproduce_figures.py         основные графики по сохранё
 posthoc_shared_distance.py   MMD/CORAL в общем пространстве признаков
 reference_results/          результаты завершённых экспериментов
 docs/                       матрицы, таблицы и основные графики
-tests/                      тесты
 ```
 
 ## Источники
