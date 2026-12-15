@@ -65,11 +65,10 @@ git clone https://github.com/unnkkks/domain-shift-and-adaptation.git
 cd domain-shift-and-adaptation
 ```
 
-Создайте окружение и активируйте его. В Windows PowerShell:
+Создайте окружение. В Windows PowerShell:
 
 ```powershell
 py -3.11 -m venv .venv
-.venv\Scripts\Activate.ps1
 ```
 
 В Linux / macOS:
@@ -78,6 +77,8 @@ py -3.11 -m venv .venv
 python3.11 -m venv .venv
 source .venv/bin/activate
 ```
+
+В остальных примерах `python` означает интерпретатор окружения. В PowerShell используйте `.venv\Scripts\python.exe` вместо `python`.
 
 <details>
 <summary>Установка PyTorch для NVIDIA GPU</summary>
@@ -92,13 +93,26 @@ python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://downl
 
 </details>
 
-Установите зависимости:
+Установите зависимости. В Windows PowerShell:
+
+```powershell
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+В Linux / macOS:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Выберите эксперимент:
+Выберите эксперимент. В Windows PowerShell:
+
+```powershell
+.venv\Scripts\python.exe main.py --config configs/digits.json
+.venv\Scripts\python.exe main.py --config configs/pacs.json
+```
+
+В Linux / macOS:
 
 ```bash
 python main.py --config configs/digits.json
