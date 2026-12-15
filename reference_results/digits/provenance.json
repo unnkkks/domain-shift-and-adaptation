@@ -1,0 +1,52 @@
+{
+  "configuration_equal_except_seeds_and_output": true,
+  "dataset_manifest_rows": 248587,
+  "dataset_manifests_equal_including_background_provenance": true,
+  "canonical_manifest_sha256": "31e30b7989990a920a7d2c844e98d1e75b313f265a2bc96649df05f2dde74e3e",
+  "implementation_signatures_equal": true,
+  "n_completed_evaluations": 384,
+  "n_runs": 2,
+  "seeds": [
+    11,
+    22
+  ],
+  "environments": {
+    "11": {
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "device": "cuda",
+      "cuda_available": true,
+      "versions": {
+        "torch": "2.6.0+cu118",
+        "torchvision": "0.21.0+cu118",
+        "numpy": "1.25.2",
+        "pandas": "2.2.3",
+        "scipy": "1.16.2",
+        "scikit-learn": "1.7.2",
+        "matplotlib": "3.10.9",
+        "Pillow": "10.0.0",
+        "datasets": "3.6.0"
+      },
+      "protocol_version": 2
+    },
+    "22": {
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "device": "cuda",
+      "cuda_available": true,
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "torchvision": "0.29.1+cu130",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "Pillow": "13.0.0",
+        "datasets": "3.6.0"
+      },
+      "protocol_version": 2
+    }
+  },
+  "interpretation": "Two observed runs; seed and software environment changed together."
+}

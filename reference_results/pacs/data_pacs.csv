@@ -1,0 +1,13 @@
+group,domain,split,n,class_0,class_1,class_2,class_3,class_4,class_5,class_6
+pacs,photo,train,1170,132,142,128,130,139,196,303
+pacs,photo,val,167,19,20,18,19,20,28,43
+pacs,photo,test,333,38,40,36,37,40,56,86
+pacs,art_painting,train,1433,265,178,200,129,141,206,314
+pacs,art_painting,val,205,38,26,28,18,20,30,45
+pacs,art_painting,test,410,76,51,57,37,40,59,90
+pacs,cartoon,train,1640,272,320,242,94,227,201,284
+pacs,cartoon,val,235,39,46,35,14,32,29,40
+pacs,cartoon,test,469,78,91,69,27,65,58,81
+pacs,sketch,train,2750,541,518,527,425,571,56,112
+pacs,sketch,val,393,77,74,75,61,82,8,16
+pacs,sketch,test,786,154,148,151,122,163,16,32

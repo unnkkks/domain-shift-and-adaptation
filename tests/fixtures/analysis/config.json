@@ -1,0 +1,63 @@
+{
+  "groups": [
+    "digits",
+    "pacs"
+  ],
+  "seeds": [
+    11,
+    22
+  ],
+  "budgets": [
+    1,
+    5,
+    10,
+    50
+  ],
+  "pairs": {
+    "digits": [
+      [
+        "mnist",
+        "usps"
+      ]
+    ],
+    "pacs": [
+      [
+        "photo",
+        "sketch"
+      ]
+    ]
+  },
+  "data_root": "data",
+  "out": "results/real_check_verified",
+  "split_seed": 2026,
+  "device": "auto",
+  "workers": 0,
+  "batch_size": 32,
+  "pacs_size": 224,
+  "base_epochs": {
+    "digits": 1,
+    "pacs": 1
+  },
+  "base_lr": {
+    "digits": 0.001,
+    "pacs": 0.0003
+  },
+  "few_steps": 10,
+  "scratch_steps": 10,
+  "ft_lr": 0.0001,
+  "scratch_lr": 0.001,
+  "dann_steps": 20,
+  "dann_lr": 0.0003,
+  "tent_steps": 10,
+  "tent_lr": 0.0001,
+  "unlabeled_limit": 64,
+  "feature_per_class": 5,
+  "diagnostics": true,
+  "max_train_per_class": 50,
+  "max_test_per_class": 20,
+  "pacs_imagenet": false,
+  "protocol_version": 2,
+  "source_selection": "source_val",
+  "mnist_parent_protocol": "paired_benchmark",
+  "domain_balanced": true
+}

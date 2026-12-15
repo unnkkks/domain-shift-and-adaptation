@@ -1,0 +1,3 @@
+metric,spearman_rho,n_unordered_pairs,interpretation
+mmd2,0.7142857142857143,6,Descriptive; dependent domain pairs; not evidence of causality or statistical significance.
+coral,0.2,6,Descriptive; dependent domain pairs; not evidence of causality or statistical significance.

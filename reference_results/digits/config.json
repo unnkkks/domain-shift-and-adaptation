@@ -1,0 +1,61 @@
+{
+  "groups": [
+    "digits"
+  ],
+  "seeds": [
+    11,
+    22
+  ],
+  "budgets": [
+    1,
+    5,
+    10,
+    50
+  ],
+  "pairs": {
+    "digits": "all",
+    "pacs": "all"
+  },
+  "data_root": "data",
+  "split_seed": 2026,
+  "device": "cuda",
+  "workers": 1,
+  "batch_size": 16,
+  "pacs_size": 224,
+  "base_epochs": {
+    "digits": 30,
+    "pacs": 50
+  },
+  "base_lr": {
+    "digits": 0.001,
+    "pacs": 0.0003
+  },
+  "few_steps": 250,
+  "scratch_steps": 250,
+  "ft_lr": 0.0001,
+  "scratch_lr": 0.001,
+  "dann_steps": 1500,
+  "dann_lr": 0.0003,
+  "tent_steps": 100,
+  "tent_lr": 0.0001,
+  "unlabeled_limit": 1024,
+  "feature_per_class": 30,
+  "diagnostics": false,
+  "max_train_per_class": null,
+  "max_test_per_class": null,
+  "pacs_imagenet": false,
+  "protocol_version": 2,
+  "source_selection": "source_val",
+  "mnist_parent_protocol": "paired_benchmark",
+  "domain_balanced": true,
+  "batch_size_by_group": {
+    "digits": 128,
+    "pacs": 16
+  },
+  "worker_min_samples": 512,
+  "zero_methods": [
+    "source_aug",
+    "multi_full"
+  ],
+  "minimum_analysis_seeds": 2
+}

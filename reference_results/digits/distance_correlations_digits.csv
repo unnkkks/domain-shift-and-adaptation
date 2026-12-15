@@ -1,0 +1,17 @@
+seed,observations,n,distance,gap,spearman_rho,interpretation
+22,unordered_6_pairs,6,mmd2,target_gap_pp,0.028571428571428574,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,unordered_6_pairs,6,mmd2,source_drop_pp,0.028571428571428574,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,unordered_6_pairs,6,coral,target_gap_pp,-0.08571428571428573,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,unordered_6_pairs,6,coral,source_drop_pp,-0.08571428571428573,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,directed_12_pairs,12,mmd2,target_gap_pp,0.09894548898363073,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,directed_12_pairs,12,mmd2,source_drop_pp,-0.01413506985480439,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,directed_12_pairs,12,coral,target_gap_pp,0.09894548898363073,Descriptive only; domain pairs share domains; no causal or significance claim.
+22,directed_12_pairs,12,coral,source_drop_pp,0.07067534927402196,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,unordered_6_pairs,6,mmd2,target_gap_pp,0.028571428571428574,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,unordered_6_pairs,6,mmd2,source_drop_pp,0.028571428571428574,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,unordered_6_pairs,6,coral,target_gap_pp,0.3714285714285715,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,unordered_6_pairs,6,coral,source_drop_pp,0.3714285714285715,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,directed_12_pairs,12,mmd2,target_gap_pp,0.02827013970960878,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,directed_12_pairs,12,mmd2,source_drop_pp,0.01413506985480439,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,directed_12_pairs,12,coral,target_gap_pp,0.1413506985480439,Descriptive only; domain pairs share domains; no causal or significance claim.
+11,directed_12_pairs,12,coral,source_drop_pp,0.1554857684028483,Descriptive only; domain pairs share domains; no causal or significance claim.

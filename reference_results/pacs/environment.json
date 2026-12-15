@@ -1,0 +1,18 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "device": "cuda",
+  "cuda_available": true,
+  "versions": {
+    "torch": "2.6.0+cu118",
+    "torchvision": "0.21.0+cu118",
+    "numpy": "1.25.2",
+    "pandas": "2.2.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "Pillow": "10.0.0",
+    "datasets": "3.6.0"
+  },
+  "protocol_version": 2
+}
